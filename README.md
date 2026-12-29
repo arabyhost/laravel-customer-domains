@@ -201,3 +201,7 @@ Cloudflare does not answer. In your own tests, `Http::fake()` stands in for both
 ## Licence
 
 MIT. Made by [ArabyHost](https://arabyhost.com/en/), an Arabic-first web host and domain seller in Cairo.
+
+## بالعربية
+
+حزمة لارافيل لمن يقدّم متجرًا أو صفحة حجز أو مدونة على موقعه، ويريد كل عميل أن يفتحها من دومينه هو. تنظّف الاسم كما كتبه العميل، وتقول له بجملة واحدة بالعربية أي سجل DNS ناقص أو خطأ، وتتأكد أن الدومين ملكه قبل ربطه. الحزمة مجانية من [عربي هوست](https://arabyhost.com/domain-registration/)، ومنه يحجز عملاؤك دوميناتهم بالجنيه أو الريال.
